@@ -130,6 +130,7 @@ button { cursor:pointer; }
 .viewer-canvas { padding:.7rem; display:grid; place-items:center; background:white; }
 .viewer-canvas img { width:auto; max-width:100%; max-height:calc(88dvh - 4rem); object-fit:contain; }
 @media (max-width:599px) {
+  #msbench .resources { flex-wrap:wrap; gap:.18rem clamp(.16rem,calc(5vw - .8rem),.48rem); }
   .publication-row { grid-template-columns: minmax(0,1fr); gap:1rem; }
   .publication-figure { width:min(100%,21rem); margin-inline:auto; }
   .viewer-toolbar { gap:.55rem; padding:.55rem; }
