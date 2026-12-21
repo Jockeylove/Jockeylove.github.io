@@ -16,9 +16,14 @@
     <section class="interests"><h2>研究兴趣</h2><ul><li>智能体记忆</li><li>经验学习</li><li>多智能体协作</li></ul></section>
     <div class="like-row"><button type="button" class="like" data-like data-off="喜欢" data-on="已喜欢" aria-pressed="false" title="仅保存在本设备"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8.5-5.2-8.5-11.3a4.65 4.65 0 0 1 8.5-2.55 4.65 4.65 0 0 1 8.5 2.55C20.5 15.8 12 21 12 21Z"/></svg><span>喜欢</span></button></div>
   </aside><div class="main-column">
-    <section class="about" id="about"><h2>关于我</h2><div class="about-copy"><p>我目前在<a href="https://www.hitsz.edu.cn/">哈尔滨工业大学（深圳）</a>攻读计算机科学与技术博士学位，师从<a href="https://homepage.hit.edu.cn/chenkehai">陈科海教授</a>。我的研究方向是智能体记忆、经验学习和多智能体协作。</p><p>最近我和合作者一起做了 <a href="#msbench">MSBench</a>。我们想弄清楚，智能体什么时候该翻回早先的对话，什么时候只看用户刚说的话就够了。</p><p>我也关心一组智能体怎样分工。在我们的<a href="#multi-agent-architectures">多智能体架构综述</a>里，我和合作者从这个问题出发，比较了不同系统的设计。</p></div></section>
+    <section class="about" id="about"><h2>关于我</h2><div class="about-copy"><p>我目前在<a href="https://www.hitsz.edu.cn/">哈尔滨工业大学（深圳）</a>攻读计算机科学与技术博士学位，师从<a href="https://homepage.hit.edu.cn/chenkehai">陈科海教授</a>。我的研究方向是智能体记忆、经验学习和多智能体协作。</p><p>在 <a href="#msbench">MSBench</a> 中，我们研究智能体何时需要回看历史对话。<a href="#kim">KIM</a> 关注另一个问题：智能体能否在不重读交互记录的情况下复用过去的成功经验？</p><p>我也关心一组智能体怎样分工。在我们的<a href="#multi-agent-architectures">多智能体架构综述</a>里，我和合作者从这个问题出发，比较了不同系统的设计。</p></div></section>
     <section class="selected" id="selected"><div class="section-heading"><h2>代表论文</h2><a class="view-all" href="../zh/publications/index.html">查看全部<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h16m-6-6 6 6-6 6"/></svg></a></div>
-    <div class="papers"><article class="paper-card" id="msbench">
+    <div class="papers"><article class="paper-card" id="kim">
+      <h3 lang="en"><a href="https://openreview.net/forum?id=LECCqVT5Sw">Keep It in Mind: Implicit Memory via <span class="compound">Latent-Space</span> Knowledge Augmentation</a></h3>
+      <p class="authors" lang="en"><span class="owner">Caishen Zhou</span>, <span>Xuefeng Bai</span>, <span>Ning Ruan</span>, <span>Xun Zhou</span>, <span>Kehai Chen</span></p>
+      <div class="venue-line"><p class="venue">ICLR 2027</p><div class="resources"><a href="https://openreview.net/forum?id=LECCqVT5Sw">OpenReview</a><span aria-hidden="true">·</span><a href="https://github.com/Jockeylove/KIM">代码</a></div></div>
+      <p class="description">KIM 从成功的交互轨迹中学习低秩调整，并将其保存在独立的记忆模块中。智能体在每一步根据当前状态读取相应的调整，无需更新基础模型参数。</p>
+    </article><article class="paper-card" id="msbench">
       <h3 lang="en"><a href="https://neurips.cc/virtual/2026/poster/150463">Know Where You Stand: <span class="compound">Memory-Source</span> Choice in <span class="compound">Long-Context</span> Dialogue Agents</a></h3>
       <p class="authors" lang="en"><span class="owner">Caishen Zhou</span>, <span>Yihong Tang</span>, <span>Xuefeng Bai</span>, <span>Kehai Chen<sup title="通讯作者" aria-label="通讯作者">†</sup></span>, <span>Min Zhang</span></p>
       <div class="venue-line"><p class="venue">NeurIPS 2026</p><div class="resources"><a href="https://neurips.cc/virtual/2026/poster/150463">论文</a><span aria-hidden="true">·</span><a href="https://jockeylove.github.io/MSBench/">项目主页</a><span aria-hidden="true">·</span><a href="https://jockeylove.github.io/MSBench/demo/">交互演示</a><span aria-hidden="true">·</span><a href="https://github.com/Jockeylove/MSBench">项目仓库</a><span aria-hidden="true">·</span><a href="../assets/msbench-poster.pdf" title="打印版海报（PDF）">海报</a></div></div>
@@ -34,7 +39,9 @@
       <div class="venue-line"><p class="venue">arXiv, 2025</p><div class="resources"><a href="https://arxiv.org/abs/2510.17491">arXiv</a></div></div>
       <p class="description">这篇综述梳理了行业智能体如何构建与落地、它们承担哪些任务，以及研究者如何评估其表现。</p>
     </article></div></section>
-    <section class="selected" id="news"><div class="section-heading"><h2>最新动态</h2></div><div class="about-copy"><p><time datetime="2026-12">2026 年 12 月</time> · <a href="./publications/index.html#kim">KIM</a> 获 ICLR 2027 录用。</p><p><time datetime="2026-09">2026 年 9 月</time> · 我们的 <a href="https://neurips.cc/virtual/2026/poster/150463">MSBench 论文</a>获 NeurIPS 2026 接收，将以海报形式展示。</p></div></section>
+    <section class="selected" id="news"><div class="section-heading"><h2>最新动态</h2></div><div class="about-copy">
+      <p><time datetime="2026-12">2026 年 12 月</time> · <a href="../zh/publications/index.html#kim">KIM</a> 获 ICLR 2027 录用。</p>
+      <p><time datetime="2026-09">2026 年 9 月</time> · 我们的 <a href="https://neurips.cc/virtual/2026/poster/150463">MSBench 论文</a>获 NeurIPS 2026 录用（海报展示）。</p></div></section>
   </div></main>
 <footer class="footer container"><span>周才深</span><nav aria-label="语言"><a lang="en" hreflang="en" href="../index.html">English</a><a lang="zh" hreflang="zh" href="../zh/index.html" aria-current="page">中文</a></nav></footer>
 </body></html>
